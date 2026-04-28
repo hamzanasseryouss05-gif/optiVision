@@ -1,0 +1,35 @@
+.stars {
+  display: inline-flex;
+  align-items: center;
+  gap: 1px;
+  line-height: 1;
+}
+
+/* Sizes */
+.sm .star { font-size: 13px; }
+.md .star { font-size: 18px; }
+.lg .star { font-size: 26px; }
+
+.star {
+  transition: transform 0.15s ease, color 0.15s ease;
+  cursor: default;
+}
+
+.filled { color: #F59E0B; }
+.half   { color: #F59E0B; opacity: 0.55; }
+.empty  { color: #D1D5DB; }
+
+/* Interactive */
+.interactive .star {
+  cursor: pointer;
+}
+
+.interactive .star:hover,
+.interactive .star.filled {
+  transform: scale(1.18);
+}
+
+.interactive .star:hover ~ .star {
+  color: #D1D5DB !important;
+  transform: scale(1) !important;
+}

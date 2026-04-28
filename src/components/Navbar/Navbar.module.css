@@ -1,0 +1,98 @@
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(16px);
+  border-bottom: 1.5px solid rgba(26, 109, 200, 0.08);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 48px;
+  height: 72px;
+  box-shadow: 0 2px 16px rgba(26, 109, 200, 0.07);
+}
+
+.logo {
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+}
+
+.logoImg {
+  height: 52px;
+  object-fit: contain;
+}
+
+.links {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.navBtn {
+  background: none;
+  border: none;
+  font-family: var(--font-body);
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--charcoal);
+  padding: 9px 22px;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: all 0.22s ease;
+  letter-spacing: 0.01em;
+}
+
+.navBtn:hover {
+  background: var(--accent);
+  color: var(--blue);
+}
+
+.navBtn.active {
+  background: var(--blue);
+  color: white;
+}
+
+.cartBtn {
+  position: relative;
+  background: none;
+  border: 2px solid var(--blue);
+  color: var(--blue);
+  border-radius: 30px;
+  padding: 8px 22px;
+  font-family: var(--font-body);
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.22s;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.cartBtn:hover {
+  background: var(--blue);
+  color: white;
+}
+
+.cartBadge {
+  background: var(--green);
+  color: white;
+  border-radius: 50%;
+  width: 20px;
+  height: 20px;
+  font-size: 11px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  top: -8px;
+  right: -8px;
+}
+
+@media (max-width: 768px) {
+  .navbar { padding: 0 20px; }
+  .links { display: none; }
+}
